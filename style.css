@@ -1,0 +1,193 @@
+/* General styles */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  line-height: 1.6;
+
+  background: #f4f4f9;
+
+  color: #333;
+
+}
+
+header {
+
+  background: #333;
+
+  color: #fff;
+
+  padding: 1rem;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  margin: 0;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+  padding: 0;
+
+}
+
+nav ul li {
+
+  display: inline;
+
+  margin: 0 15px;
+
+}
+
+nav ul li a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+}
+
+section {
+
+  padding: 2rem;
+
+  text-align: center;
+
+}
+
+#about {
+
+  padding: 2rem;
+
+  text-align: center;
+
+  background: #f9f9f9;
+
+  border-radius: 10px;
+
+  width: 60%;
+
+  margin: 2rem auto;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+/* Profile Photo */
+
+.profile-pic {
+
+  width: 150px;
+
+  height: 150px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+
+  border: 3px solid #007bff;
+
+}
+
+.skills-list {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  padding: 0;
+
+}
+
+.skills-list li {
+
+  background: #007bff;
+
+  color: #fff;
+
+  padding: 10px 20px;
+
+  border-radius: 5px;
+
+}
+
+.project-card {
+
+  background: #fff;
+
+  padding: 1rem;
+
+  margin: 1rem auto;
+
+  width: 60%;
+
+  border-radius: 10px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+}
+
+form {
+
+  max-width: 400px;
+
+  margin: auto;
+
+}
+
+form input, form textarea, form button {
+
+  width: 100%;
+
+  margin: 10px 0;
+
+  padding: 10px;
+
+}
+
+form button {
+
+  background: #007bff;
+
+  color: white;
+
+  border: none;
+
+  cursor: pointer;
+
+}
+
+form button:hover {
+
+  background: #0056b3;
+
+}
+
+footer {
+
+  background: #333;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 1rem;
+
+  margin-top: 2rem;
+
+}
